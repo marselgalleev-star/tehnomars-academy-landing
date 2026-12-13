@@ -1,5 +1,7 @@
-:HL["/tehnomars-academy-landing/_next/static/chunks/11kmdv_lsg58z.css","style"]
-:HL["/tehnomars-academy-landing/_next/static/media/1361b9baaefe9807-s.p.1d_6dtvtn9g3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/tehnomars-academy-landing/_next/static/media/65341aea9fb91af5-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1-a8-nsjsjqgx.css","style"]
+:HL["/_next/static/media/1361b9baaefe9807-s.p.1d_6dtvtn9g3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/3383ca8b946b84c9-s.p.3o02-8iknf6dl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/65341aea9fb91af5-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9d9d8fde33b299ed-s.p.1bk8_xp319hr4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"7W-o3quwJ8pjGJ-DuAov7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nGudYI3GYCzTKYcq438S9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
